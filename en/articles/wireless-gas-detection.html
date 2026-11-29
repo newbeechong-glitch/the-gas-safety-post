@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Wireless Gas Detection: Protocols, Radio Approvals and Battery Reality — The Gas Safety Post</title>
+<meta name="description" content="WirelessHART and ISA100 in plain language, why radio certification is separate from explosion protection, and the questions to ask before going wireless.">
+<link rel="canonical" href="https://the-gas-safety-post.pages.dev/en/articles/wireless-gas-detection.html">
+<link rel="alternate" hreflang="en" href="https://the-gas-safety-post.pages.dev/en/articles/wireless-gas-detection.html">
+<link rel="alternate" hreflang="zh" href="https://the-gas-safety-post.pages.dev/zh/articles/wireless-gas-detection.html">
+<meta property="og:type" content="article">
+<meta property="og:title" content="Wireless Gas Detection: Protocols, Radio Approvals and Battery Reality">
+<meta property="og:description" content="Why a radio certificate is a separate question from an Ex certificate, and what to ask vendors before you commit.">
+<link rel="stylesheet" href="../../assets/style.css">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"Article","headline":"Wireless Gas Detection: Protocols, Radio Approvals and Battery Reality","inLanguage":"en","datePublished":"2026-11-29","author":{"@type":"Organization","name":"The Gas Safety Post"},"publisher":{"@type":"Organization","name":"The Gas Safety Post"},"mainEntityOfPage":"https://the-gas-safety-post.pages.dev/en/articles/wireless-gas-detection.html","description":"WirelessHART and ISA100 explained, radio type approval vs explosion protection, battery and update-rate trade-offs, vendor questions."}
+</script>
+</head>
+<body>
+<header class="masthead">
+  <div class="wrap">
+    <span class="signal" aria-hidden="true"><i></i><i></i><i></i></span>
+    <div class="brand">The Gas Safety Post<small>Gas detection, explained</small></div>
+    <nav>
+      <a href="../">Home</a>
+      <a href="../about.html">About</a>
+      <a href="../contact.html">Contact</a>
+      <a class="lang" href="../../zh/articles/wireless-gas-detection.html" hreflang="zh">中文版</a>
+    </nav>
+  </div>
+</header>
+
+<p class="lang-switch">本页中文版：<a href="../../zh/articles/wireless-gas-detection.html" hreflang="zh">无线气体探测：协议、无线电核准与电池的实话</a></p>
+
+<article class="post">
+  <h1>Wireless Gas Detection: Protocols, Radio Approvals and Battery Reality</h1>
+  <p class="byline">Technology · The Gas Safety Post · 29 November 2026</p>
+
+  <p>Pulling cable is often the most expensive part of adding a gas detector — across a tank farm, through a live plant, or out to a temporary work site. Wireless detectors promise to delete that cost, and sometimes they genuinely do. But "wireless" bundles three separate questions that are easy to blur: how the radios talk, whether the radio is legal to switch on in your country, and whether the battery maths works for your risk. Here they are, unbundled.</p>
+
+  <h2>The two protocols you will actually meet</h2>
+  <p>Industrial wireless gas detectors overwhelmingly speak one of two mesh-network standards, both built on the same 2.4 GHz IEEE 802.15.4 radio foundation:</p>
+  <ul>
+    <li><strong>WirelessHART</strong> (standardised as IEC 62591): the wireless extension of the HART world. Devices form a self-organising mesh, route around obstacles through neighbours, and report to a gateway that presents data to the control system, often as HART or Modbus. If your plant already runs HART instrumentation, the concepts and tooling will feel familiar.</li>
+    <li><strong>ISA100.11a</strong> (standardised as IEC 62734): a more general-purpose industrial wireless standard from the ISA100 family, designed to carry multiple protocols and application types over one network, with flexible routing and tunnelling.</li>
+  </ul>
+  <p>The two are not interoperable at the device level: a WirelessHART detector does not join an ISA100 network. Your protocol choice is therefore also a vendor-ecosystem choice, and it should be made at plant level, not per purchase order. Alongside these, you will also meet proprietary sub-GHz links and, increasingly, cellular or LoRa-style offerings for remote and temporary sites — legitimate tools, but each with its own network and approval story to check.</p>
+
+  <h2>Why there is a radio certificate at all</h2>
+  <p>A radio transmitter is a guest in shared spectrum. Every jurisdiction licenses that spectrum and requires equipment to prove it behaves: transmitting only in permitted bands, within power limits, without splattering interference into neighbouring services. That proof is the radio type approval — FCC authorisation in the United States, the radio equipment regime under CE marking in Europe, SRRC approval in China, and their equivalents elsewhere.</p>
+  <p>Two consequences catch buyers out:</p>
+  <ul>
+    <li><strong>Radio approval is separate from explosion protection.</strong> An ATEX/IECEx or Chinese Ex certificate says the device won't ignite the atmosphere. It says nothing about whether its radio may legally transmit in your country. A detector can be impeccably Ex-certified and still be an unapproved radio where you plan to install it.</li>
+    <li><strong>Approval is configuration-specific.</strong> The certificate covers a defined product: that radio module, that antenna, that firmware family. A variant with a different antenna or a module swap is, legally, a different radio until assessed.</li>
+  </ul>
+  <p>And a third distinction matters when vendors wave certificates: a <em>protocol</em> certification (the device correctly implements WirelessHART, say) is yet another thing — interoperability assurance, not legal permission to transmit, and not explosion protection either. Three certificates, three different promises.</p>
+
+  <h2>Battery reality: the update-rate bargain</h2>
+  <p>A wireless detector's battery life is not a property; it is a bargain you strike with its update rate. A sensor that measures and transmits every few seconds lives a very different life from one that checks in every minute, and gas detection is unforgiving about latency: the whole point is early warning. When a datasheet quotes a battery life in years, ask "at what update rate, at what temperature, with what routing load?" Mesh routing spends other devices' batteries too — a detector doubling as a busy router for its neighbours drains faster than a leaf node. Cold weather taxes batteries further. None of this kills the wireless case; all of it belongs in the design, not in the commissioning surprises.</p>
+  <p>There is also an integrity question wired systems answer for free: supervision. A healthy wireless system continuously proves each device is alive and reporting, and alarms on silence — because a dead battery and a safe atmosphere look identical from the control room unless the system distinguishes them.</p>
+
+  <div class="ad-slot" data-slot="article-mid"><!-- Ad slot reserved. AdSense code is added only after approval. --></div>
+
+  <div class="checklist">
+    <h3>Questions to ask before you commit</h3>
+    <ul>
+      <li>Which protocol, and does it match the plant's existing (or planned) wireless infrastructure and gateway capacity?</li>
+      <li>Show me the radio type approval for <em>my</em> country, for this exact model and antenna — not a sibling product's.</li>
+      <li>Separately: the explosion-protection certificate for my zone and gas group, and the measurement-performance approval. Three documents, please.</li>
+      <li>Battery life at <em>my</em> required update rate and worst-case temperature — and what happens to that figure when the device routes for neighbours?</li>
+      <li>How is loss of communications detected and alarmed? What does the control room see when a device dies?</li>
+      <li>What is the end-to-end alarm latency at the chosen update rate, and is it acceptable for the response plan?</li>
+      <li>How are batteries changed in the field — hot-swappable in the hazardous area, or does the point go offline?</li>
+      <li>What does the network need from me: gateways, repeaters, site survey — and who owns spectrum interference problems later?</li>
+    </ul>
+  </div>
+
+  <p>Wireless earns its place where cable is impractical, where points are temporary or mobile, and where a plant is filling coverage gaps it could never justify trenching for. It earns it honestly when the protocol fits the plant, the radio is legal where it stands, and the battery arithmetic is done with the update rate the risk demands — not the one that makes the brochure number biggest.</p>
+</article>
+
+<footer class="site">
+  <div class="wrap">
+    <div class="cols">
+      <div>
+        <h4>Read</h4>
+        <ul>
+          <li><a href="choosing-fixed-gas-detector.html">Choosing a fixed detector</a></li>
+          <li><a href="calibration-bump-testing.html">Calibration &amp; bump testing</a></li>
+          <li><a href="sensor-technologies-compared.html">Sensor technologies compared</a></li>
+          <li><a href="sil-gas-detection.html">SIL in gas detection</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Site</h4>
+        <ul>
+          <li><a href="../about.html">About</a></li>
+          <li><a href="../privacy.html">Privacy</a></li>
+          <li><a href="../contact.html">Contact</a></li>
+        </ul>
+      </div>
+    </div>
+    <p class="fine">© 2026 The Gas Safety Post. Independent editorial content written from public industry knowledge.</p>
+  </div>
+</footer>
+</body>
+</html>

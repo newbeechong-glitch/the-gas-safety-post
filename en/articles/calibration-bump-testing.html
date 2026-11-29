@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Calibration and Bump Testing, Explained — The Gas Safety Post</title>
+<meta name="description" content="Bump test vs calibration: what each one proves, how often to do them, and what EN 60079-29 and GB 12358 expect — explained in plain language.">
+<link rel="canonical" href="https://the-gas-safety-post.pages.dev/en/articles/calibration-bump-testing.html">
+<link rel="alternate" hreflang="en" href="https://the-gas-safety-post.pages.dev/en/articles/calibration-bump-testing.html">
+<link rel="alternate" hreflang="zh" href="https://the-gas-safety-post.pages.dev/zh/articles/calibration-bump-testing.html">
+<meta property="og:type" content="article">
+<meta property="og:title" content="Calibration and Bump Testing, Explained">
+<meta property="og:description" content="They are not the same thing: what a bump test proves, what a calibration adjusts, and what the standards expect.">
+<link rel="stylesheet" href="../../assets/style.css">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"Article","headline":"Calibration and Bump Testing, Explained","inLanguage":"en","datePublished":"2026-11-29","author":{"@type":"Organization","name":"The Gas Safety Post"},"publisher":{"@type":"Organization","name":"The Gas Safety Post"},"mainEntityOfPage":"https://the-gas-safety-post.pages.dev/en/articles/calibration-bump-testing.html","description":"Bump test vs calibration: what each proves, how often to do them, and what EN 60079-29 and GB 12358 expect at explainer level."}
+</script>
+</head>
+<body>
+<header class="masthead">
+  <div class="wrap">
+    <span class="signal" aria-hidden="true"><i></i><i></i><i></i></span>
+    <div class="brand">The Gas Safety Post<small>Gas detection, explained</small></div>
+    <nav>
+      <a href="../">Home</a>
+      <a href="../about.html">About</a>
+      <a href="../contact.html">Contact</a>
+      <a class="lang" href="../../zh/articles/calibration-bump-testing.html" hreflang="zh">中文版</a>
+    </nav>
+  </div>
+</header>
+
+<p class="lang-switch">本页中文版：<a href="../../zh/articles/calibration-bump-testing.html" hreflang="zh">标定与功能测试（撞击测试），到底有什么区别</a></p>
+
+<article class="post">
+  <h1>Calibration and Bump Testing, Explained</h1>
+  <p class="byline">Maintenance · The Gas Safety Post · 29 November 2026</p>
+
+  <p>Few pairs of words cause more quiet confusion in gas detection than "calibration" and "bump test". They are used interchangeably in toolbox talks, specified interchangeably in procedures — and they are not the same activity, do not prove the same thing, and are not interchangeable when something goes wrong. Here is the distinction, and what the standards actually expect.</p>
+
+  <h2>The bump test: "does it still respond?"</h2>
+  <p>A bump test (also called a functional test or span check) exposes the sensor briefly to a known concentration of the target gas — enough to confirm three things: the gas path is not blocked, the sensor responds within an acceptable time, and the alarms (audible, visual, and any output relays) actually trigger. Nothing is adjusted. A bump test is a pass/fail question: <em>if gas reached this detector right now, would anyone know?</em></p>
+  <p>Its value is catching the failures that happen silently between calibrations: a blocked sinter or filter after a dusty week, an insect nest in a sample line, a sensor that died on Tuesday. For portable instruments, manufacturers and safety bodies consistently recommend a bump test before each day's or shift's use. For fixed detectors, a periodic functional test with gas applied at the sensor — not just an electronic simulation from the control room — is the equivalent discipline.</p>
+
+  <h2>Calibration: "is what it says true?"</h2>
+  <p>Calibration compares the instrument's reading against a known gas concentration and <em>adjusts</em> the instrument so the reading is right. It has two halves:</p>
+  <ul>
+    <li><strong>Zero:</strong> setting the baseline in clean air (or with certified zero gas where the atmosphere can't be trusted).</li>
+    <li><strong>Span:</strong> applying a certified calibration gas of known concentration and adjusting the gain so the displayed value matches.</li>
+  </ul>
+  <p>Calibration answers a different question from the bump test: not "does it respond?" but "when it says 40% LEL, is it really 40% LEL?" A detector can pass a bump test cheerfully while reading 25% low — responding, alarming, and understating every real release. That is why one activity never replaces the other.</p>
+
+  <h2>How often? What the standards expect</h2>
+  <p>There is no single universal interval, and anyone who quotes one number for every detector and every site is oversimplifying. The framework most standards share looks like this:</p>
+  <ul>
+    <li><strong>The manufacturer's instructions are the baseline.</strong> EN 60079-29-2 (the selection, installation, use and maintenance guide for flammable-gas detectors) builds its maintenance expectations around the manufacturer's stated calibration intervals, adjusted by the user's experience of the actual environment. In China, GB 12358 sets the performance requirements for industrial gas detectors and alarms, and metrological verification rules (for example the JJG 693 verification regulation for combustible-gas alarms) add a legal-verification layer for instruments used where measurement results carry regulatory weight.</li>
+    <li><strong>Environment stretches or shrinks the interval.</strong> Harsh duty — poisons, high humidity, extreme temperatures, frequent gas exposure — drifts sensors faster. Sites earn shorter intervals through their bump-test and calibration records: if instruments repeatedly arrive at calibration significantly out of tolerance, the interval is too long, whatever the manual says.</li>
+    <li><strong>Events trigger checks regardless of the calendar.</strong> After any significant gas exposure, physical shock, sensor replacement or failed bump test, the instrument gets a full calibration before it goes back into service.</li>
+    <li><strong>A failed bump test means calibration (or repair), now.</strong> The bump test is the tripwire; calibration is the response. An instrument that fails its morning bump test does not go into the plant "to be watched".</li>
+  </ul>
+
+  <h2>The gas itself is part of the system</h2>
+  <p>Both activities stand or fall on the test gas. Use certified gas at the concentration the manufacturer specifies, in date, with the correct regulator and flow rate. Expired cylinders and "close enough" substitute gases produce paperwork, not assurance. Cross-calibration — calibrating for one gas using another with a correction factor — is legitimate where the manufacturer publishes the factors, and a quiet source of error everywhere else.</p>
+
+  <div class="ad-slot" data-slot="article-mid"><!-- Ad slot reserved. AdSense code is added only after approval. --></div>
+
+  <div class="checklist">
+    <h3>A workable maintenance rhythm</h3>
+    <ul>
+      <li>Portables: bump test before each shift's use; calibrate per manufacturer interval and after any failed bump test</li>
+      <li>Fixed points: periodic functional (gas) test at the sensor; calibration at the manufacturer interval, shortened by site experience</li>
+      <li>Record as-found readings at every calibration — the drift history is what justifies your intervals</li>
+      <li>Certified, in-date calibration gas; correct regulator and flow; factors only from the manufacturer's published tables</li>
+      <li>Failed bump test = out of service until calibrated or repaired. No exceptions written in pencil</li>
+      <li>Keep the records: in an incident investigation, the calibration file is the detector's testimony</li>
+    </ul>
+  </div>
+
+  <p>None of this is glamorous, and that is rather the point. Gas detectors do not usually fail dramatically; they fail by drifting, clogging and dying quietly in a corner. A bump test asks "are you awake?", a calibration asks "are you honest?" — a plant that asks both questions on schedule rarely has to ask a third one afterwards.</p>
+</article>
+
+<footer class="site">
+  <div class="wrap">
+    <div class="cols">
+      <div>
+        <h4>Read</h4>
+        <ul>
+          <li><a href="choosing-fixed-gas-detector.html">Choosing a fixed detector</a></li>
+          <li><a href="sensor-technologies-compared.html">Sensor technologies compared</a></li>
+          <li><a href="sil-gas-detection.html">SIL in gas detection</a></li>
+          <li><a href="wireless-gas-detection.html">Wireless gas detection</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Site</h4>
+        <ul>
+          <li><a href="../about.html">About</a></li>
+          <li><a href="../privacy.html">Privacy</a></li>
+          <li><a href="../contact.html">Contact</a></li>
+        </ul>
+      </div>
+    </div>
+    <p class="fine">© 2026 The Gas Safety Post. Independent editorial content written from public industry knowledge. Always follow the current standard text and the manufacturer's instructions for your equipment.</p>
+  </div>
+</footer>
+</body>
+</html>

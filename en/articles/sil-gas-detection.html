@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>SIL in Gas Detection: What It Means and What It Doesn't — The Gas Safety Post</title>
+<meta name="description" content="SIL belongs to a safety function, not a brochure. What the levels describe, why 'SIL-capable' is not a certified loop, and what proof testing really commits you to.">
+<link rel="canonical" href="https://the-gas-safety-post.pages.dev/en/articles/sil-gas-detection.html">
+<link rel="alternate" hreflang="en" href="https://the-gas-safety-post.pages.dev/en/articles/sil-gas-detection.html">
+<link rel="alternate" hreflang="zh" href="https://the-gas-safety-post.pages.dev/zh/articles/sil-gas-detection.html">
+<meta property="og:type" content="article">
+<meta property="og:title" content="SIL in Gas Detection: What It Means and What It Doesn't">
+<meta property="og:description" content="SIL belongs to a safety function, not to a product label. An explainer on IEC 61508 thinking applied to gas detection.">
+<link rel="stylesheet" href="../../assets/style.css">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"Article","headline":"SIL in Gas Detection: What It Means and What It Doesn't","inLanguage":"en","datePublished":"2026-11-29","author":{"@type":"Organization","name":"The Gas Safety Post"},"publisher":{"@type":"Organization","name":"The Gas Safety Post"},"mainEntityOfPage":"https://the-gas-safety-post.pages.dev/en/articles/sil-gas-detection.html","description":"What safety integrity levels describe, why SIL applies to loops not devices, and the questions to ask about SIL claims in gas detection."}
+</script>
+</head>
+<body>
+<header class="masthead">
+  <div class="wrap">
+    <span class="signal" aria-hidden="true"><i></i><i></i><i></i></span>
+    <div class="brand">The Gas Safety Post<small>Gas detection, explained</small></div>
+    <nav>
+      <a href="../">Home</a>
+      <a href="../about.html">About</a>
+      <a href="../contact.html">Contact</a>
+      <a class="lang" href="../../zh/articles/sil-gas-detection.html" hreflang="zh">中文版</a>
+    </nav>
+  </div>
+</header>
+
+<p class="lang-switch">本页中文版：<a href="../../zh/articles/sil-gas-detection.html" hreflang="zh">气体探测里的 SIL：它到底说了什么、没说什么</a></p>
+
+<article class="post">
+  <h1>SIL in Gas Detection: What It Means and What It Doesn't</h1>
+  <p class="byline">Functional safety · The Gas Safety Post · 29 November 2026</p>
+
+  <p>"SIL 2" might be the most confidently printed and least understood phrase in gas detection. It appears on datasheets, tender documents and sales slides as if it were a grade of detector, like IP66 or a temperature class. It is not. SIL — Safety Integrity Level — is a property of a <em>safety function</em> performed by a whole loop of equipment, assessed under the IEC 61508 family of standards (with IEC 61511 as the process-industry application). Understanding that one sentence dissolves most of the confusion in the market.</p>
+
+  <h2>What a SIL actually describes</h2>
+  <p>A safety instrumented function (SIF) is a defined protective action: <em>when this condition is detected, that response happens, within this time</em>. In gas detection, a typical SIF might be: "on confirmed high gas in the compressor hall, isolate the feed and start emergency ventilation." The SIL assigned to that function expresses how reliable it must be — expressed, for functions that operate on demand, as the average probability that it fails to work when needed (PFDavg). The bands are standard and worth knowing:</p>
+  <table class="spec">
+    <tr><th>Level</th><th>PFDavg (low-demand mode)</th><th>Plain meaning</th></tr>
+    <tr><td>SIL 1</td><td>0.01 to &lt;0.1</td><td>May fail on demand up to roughly 1 time in 10</td></tr>
+    <tr><td>SIL 2</td><td>0.001 to &lt;0.01</td><td>Between 1 in 100 and 1 in 1,000 demands</td></tr>
+    <tr><td>SIL 3</td><td>0.0001 to &lt;0.001</td><td>Between 1 in 1,000 and 1 in 10,000 demands</td></tr>
+    <tr><td>SIL 4</td><td>0.00001 to &lt;0.0001</td><td>Rarely used in process industry practice</td></tr>
+  </table>
+  <p>The SIL target for a function comes from the risk assessment — how bad the consequence is, how often the demand occurs, and what other protection layers already exist. It is an output of hazard analysis, not a shopping preference for the highest number available.</p>
+
+  <h2>Why a detector alone cannot "be SIL 2"</h2>
+  <p>The loop includes the sensor, the logic solver, the final elements (valves, ventilation starters, beacons), the wiring, the power supplies — and the proof-test regime that keeps all of it honest over decades. The loop's PFDavg is built from every element's failure data, the voting arrangement (1oo1, 1oo2, 2oo3…), diagnostics, and how often and how completely the loop is proof tested. A superb detector wired to an untested valve delivers the valve's reliability, not the detector's.</p>
+  <p>So what does it mean when a detector datasheet says "SIL 2"? Usually one of two legitimate things:</p>
+  <ul>
+    <li><strong>"SIL-capable" / suitable for use in a SIL 2 loop:</strong> the device has been assessed (often by an independent body) for the systematic capability and hardware metrics — failure rates, safe failure fraction, FMEDA data — that let a loop designer <em>use</em> it in a function up to that level, within stated conditions.</li>
+    <li><strong>A certified subsystem:</strong> less commonly, a defined detector-plus-transmitter combination carries a certificate with specific conditions of use.</li>
+  </ul>
+  <p>Both are inputs to a loop calculation. Neither is a promise that your installed function achieves SIL 2. When a tender says "detectors shall be SIL 2", the technically literate reading is "detectors shall be certified as suitable for use in SIL 2 functions, and the loop shall be verified to meet its target" — and the second half is your engineering work, not the vendor's label.</p>
+
+  <h2>What SIL doesn't cover</h2>
+  <ul>
+    <li><strong>Detection coverage.</strong> SIL says nothing about whether gas will reach the detector. Placement and gas mapping — the subject of our <a href="choosing-fixed-gas-detector.html">selection guide</a> — dominate real-world effectiveness and sit entirely outside the SIL arithmetic.</li>
+    <li><strong>Detection performance approval.</strong> A SIL assessment is not a measurement-performance certificate. Standards such as EN 60079-29-1 (or GB 12358 in China) address whether the instrument measures gas correctly; IEC 61508 addresses whether the function is dependable. A loop needs both conversations.</li>
+    <li><strong>Freedom from maintenance.</strong> Quite the opposite: the PFDavg calculation assumes proof testing at stated intervals with stated coverage. Skip the proof tests and the claimed SIL quietly evaporates — the paperwork just doesn't know it yet.</li>
+    <li><strong>Every gas-detection duty.</strong> Much gas detection is alarm-and-respond by people, or general area monitoring, and is not claimed as a SIF at all. That is legitimate engineering — provided nobody later pretends, in an audit or an incident report, that it was a SIL-rated function.</li>
+  </ul>
+
+  <div class="ad-slot" data-slot="article-mid"><!-- Ad slot reserved. AdSense code is added only after approval. --></div>
+
+  <div class="checklist">
+    <h3>Questions that cut through a SIL claim</h3>
+    <ul>
+      <li>"SIL of <em>which function</em>, exactly?" — make them describe the loop, the demand and the response.</li>
+      <li>"Is this device certified suitable for use in that level of loop, and by whom? May I see the certificate and its conditions?"</li>
+      <li>"Where is the FMEDA / failure-rate data my loop calculation needs?"</li>
+      <li>"What proof-test interval and coverage does the claimed performance assume — and can my maintenance team actually deliver it?"</li>
+      <li>"Which parts of the loop are outside this claim?" (Logic solver? Final elements? Power?)</li>
+      <li>"And separately: what is the detector's measurement-performance approval?"</li>
+    </ul>
+  </div>
+
+  <p>Used properly, SIL is a disciplined way to spend reliability money where the risk justifies it. Used as a label, it is expensive decoration. The difference is whether someone, somewhere, owns the loop calculation and the proof-test schedule. If that's you, this article's questions are your starting kit.</p>
+</article>
+
+<footer class="site">
+  <div class="wrap">
+    <div class="cols">
+      <div>
+        <h4>Read</h4>
+        <ul>
+          <li><a href="choosing-fixed-gas-detector.html">Choosing a fixed detector</a></li>
+          <li><a href="calibration-bump-testing.html">Calibration &amp; bump testing</a></li>
+          <li><a href="sensor-technologies-compared.html">Sensor technologies compared</a></li>
+          <li><a href="wireless-gas-detection.html">Wireless gas detection</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Site</h4>
+        <ul>
+          <li><a href="../about.html">About</a></li>
+          <li><a href="../privacy.html">Privacy</a></li>
+          <li><a href="../contact.html">Contact</a></li>
+        </ul>
+      </div>
+    </div>
+    <p class="fine">© 2026 The Gas Safety Post. Independent editorial content written from public industry knowledge. This explainer is background reading, not a functional-safety assessment.</p>
+  </div>
+</footer>
+</body>
+</html>

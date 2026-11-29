@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Electrochemical vs Infrared vs Catalytic Sensors: An Honest Comparison — The Gas Safety Post</title>
+<meta name="description" content="How the three workhorse gas-sensing technologies really behave: principles, strengths, poisons, cross-sensitivities and the gases each one cannot see.">
+<link rel="canonical" href="https://the-gas-safety-post.pages.dev/en/articles/sensor-technologies-compared.html">
+<link rel="alternate" hreflang="en" href="https://the-gas-safety-post.pages.dev/en/articles/sensor-technologies-compared.html">
+<link rel="alternate" hreflang="zh" href="https://the-gas-safety-post.pages.dev/zh/articles/sensor-technologies-compared.html">
+<meta property="og:type" content="article">
+<meta property="og:title" content="Electrochemical vs Infrared vs Catalytic Sensors: An Honest Comparison">
+<meta property="og:description" content="Every sensing technology has a failure mode it does not advertise. Here they are, side by side.">
+<link rel="stylesheet" href="../../assets/style.css">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"Article","headline":"Electrochemical vs Infrared vs Catalytic Sensors: An Honest Comparison","inLanguage":"en","datePublished":"2026-11-29","author":{"@type":"Organization","name":"The Gas Safety Post"},"publisher":{"@type":"Organization","name":"The Gas Safety Post"},"mainEntityOfPage":"https://the-gas-safety-post.pages.dev/en/articles/sensor-technologies-compared.html","description":"Principles, strengths, poisons, cross-sensitivities and blind spots of catalytic, infrared and electrochemical gas sensors."}
+</script>
+</head>
+<body>
+<header class="masthead">
+  <div class="wrap">
+    <span class="signal" aria-hidden="true"><i></i><i></i><i></i></span>
+    <div class="brand">The Gas Safety Post<small>Gas detection, explained</small></div>
+    <nav>
+      <a href="../">Home</a>
+      <a href="../about.html">About</a>
+      <a href="../contact.html">Contact</a>
+      <a class="lang" href="../../zh/articles/sensor-technologies-compared.html" hreflang="zh">中文版</a>
+    </nav>
+  </div>
+</header>
+
+<p class="lang-switch">本页中文版：<a href="../../zh/articles/sensor-technologies-compared.html" hreflang="zh">电化学、红外、催化燃烧三种传感器，到底差在哪</a></p>
+
+<article class="post">
+  <h1>Electrochemical vs Infrared vs Catalytic Sensors: An Honest Comparison</h1>
+  <p class="byline">Technology · The Gas Safety Post · 29 November 2026</p>
+
+  <p>Ask a room of instrument engineers which sensing technology is "best" and you will start an argument that outlasts the coffee. The honest answer is that each of the three workhorse technologies — catalytic, infrared and electrochemical — is excellent at one job and quietly bad at another, and every one of them has a failure mode that never makes it into the sales presentation. Here they are, compared the way a maintenance budget experiences them.</p>
+
+  <h2>Catalytic (pellistor): the veteran for combustibles</h2>
+  <p><strong>How it works.</strong> A heated catalyst-coated bead burns combustible gas on its surface; the heat changes the bead's resistance, and the change is read as gas concentration in %LEL.</p>
+  <p><strong>Strengths.</strong> It responds to almost all combustible gases, including hydrogen. It is simple, well understood, inexpensive, and has decades of field history. Response is fast and the technology is available in almost every form factor.</p>
+  <p><strong>The failure modes nobody advertises.</strong></p>
+  <ul>
+    <li><strong>It needs oxygen.</strong> Combustion requires oxygen; in an inerted or oxygen-depleted atmosphere the sensor under-reads or stops responding entirely — exactly when a rich gas atmosphere may be present.</li>
+    <li><strong>It can be poisoned.</strong> Silicones (sealants, lubricants, some personal-care products), sulfur compounds, lead and halogenated compounds can permanently destroy the catalyst's activity. Worse, poisoning is invisible: the sensor sits there looking healthy and reading low. Inhibitors such as H₂S can also suppress response temporarily.</li>
+    <li><strong>It reads "a combustible gas", not "this gas".</strong> Response differs per gas; a detector calibrated on methane under-reads heavier hydrocarbons unless correction factors are applied.</li>
+    <li><strong>High gas can hurt it.</strong> Exposure to gas well above the LEL can damage or desensitise the bead, and readings in over-range conditions can behave counter-intuitively on some designs.</li>
+  </ul>
+
+  <h2>Infrared (IR): the specialist for hydrocarbons</h2>
+  <p><strong>How it works.</strong> Hydrocarbon molecules absorb infrared light at characteristic wavelengths. The detector shines IR through the sample (point type) or along an open path (open-path type) and measures how much is absorbed.</p>
+  <p><strong>Strengths.</strong> No oxygen needed — it works in inert atmospheres. Nothing is consumed and nothing burns, so there is no catalyst to poison; silicones and sulfur do not blind it. Fail-safe optics on modern designs announce their own fouling. Open-path versions watch a whole fence line or tank farm in LEL·metres rather than a single point.</p>
+  <p><strong>The failure modes nobody advertises.</strong></p>
+  <ul>
+    <li><strong>It cannot see hydrogen.</strong> H₂ does not absorb infrared in the usable bands. For hydrogen service, IR is simply not an option — a fact that matters more every year as hydrogen projects multiply.</li>
+    <li><strong>Gas-specific response.</strong> Like catalytic sensors, IR responds differently to different hydrocarbons; calibration gas and correction factors matter.</li>
+    <li><strong>Optics foul.</strong> Dirt, condensation, ice and insects on windows attenuate the beam. Good designs detect and report this; neglected ones drift.</li>
+    <li><strong>Cost and power.</strong> IR points historically cost more and draw more power than catalytic beads — a real consideration for wireless and portable instruments.</li>
+  </ul>
+
+  <h2>Electrochemical: the toxic-gas workhorse</h2>
+  <p><strong>How it works.</strong> The target gas reacts at an electrode in a small cell of electrolyte, generating a current proportional to concentration — the tool of choice for toxic gases in parts per million: CO, H₂S, O₂ (galvanic variant), Cl₂, NH₃, SO₂ and many more.</p>
+  <p><strong>Strengths.</strong> Sensitive at the low ppm levels where toxic exposure limits live, selective enough for most duties, low power (ideal for portables and wireless), and inexpensive per point.</p>
+  <p><strong>The failure modes nobody advertises.</strong></p>
+  <ul>
+    <li><strong>It is a consumable.</strong> The cell dries out and depletes with age and use; a service life of a few years is normal, and the end is not always announced politely. Budget for replacement cells as surely as for calibration gas.</li>
+    <li><strong>Cross-sensitivity is real.</strong> An H₂S cell that also answers hydrogen, a CO cell that answers hydrogen generously — every electrochemical sensor has interferents listed in the small print. In mixed-gas atmospheres, readings are evidence, not gospel.</li>
+    <li><strong>Environment pushes it around.</strong> Very dry or very humid air, and temperature extremes, shift the baseline; electrolyte can leak or dry in harsh duty.</li>
+    <li><strong>Over-range can stun it.</strong> A big slug of gas can saturate the cell and take time to recover — during which the display may not be telling the truth about a still-dangerous atmosphere.</li>
+  </ul>
+
+  <table class="spec">
+    <tr><th>Question</th><th>Catalytic</th><th>Infrared</th><th>Electrochemical</th></tr>
+    <tr><td>Typical duty</td><td>Combustibles, %LEL</td><td>Hydrocarbons, %LEL / LEL·m</td><td>Toxics &amp; O₂, ppm / %vol</td></tr>
+    <tr><td>Detects hydrogen?</td><td>Yes</td><td><strong>No</strong></td><td>Only with an H₂-specific cell</td></tr>
+    <tr><td>Needs oxygen to work?</td><td><strong>Yes</strong></td><td>No</td><td>O₂ cells measure it; others largely unaffected</td></tr>
+    <tr><td>Poisoning risk</td><td><strong>High</strong> (silicones, sulfur…)</td><td>None (optics foul instead)</td><td>Low; cross-sensitivity instead</td></tr>
+    <tr><td>Consumable?</td><td>Bead ages; poison events shorten life</td><td>No consumed element</td><td><strong>Yes</strong> — cell is a spare part</td></tr>
+    <tr><td>Power appetite</td><td>Moderate (heated bead)</td><td>Moderate–high</td><td>Low</td></tr>
+    <tr><td>Classic blind spot</td><td>Inert atmospheres; poisoned bead reads low</td><td>Hydrogen; fouled optics</td><td>Interferent gases; end-of-life drift</td></tr>
+  </table>
+
+  <div class="ad-slot" data-slot="article-mid"><!-- Ad slot reserved. AdSense code is added only after approval. --></div>
+
+  <div class="checklist">
+    <h3>Choosing, in one pass</h3>
+    <ul>
+      <li>Hydrogen anywhere in the picture? Catalytic (or a dedicated H₂ cell) — never IR.</li>
+      <li>Inerted vessels, low-oxygen areas? IR for hydrocarbons; catalytic will lie to you.</li>
+      <li>Silicones or sulfur in the process air? Budget for catalytic poisoning, or choose IR.</li>
+      <li>Toxics at ppm levels? Electrochemical — and read its cross-sensitivity table before trusting it near other gases.</li>
+      <li>Wireless or portable? Power draw pushes you to electrochemical and modern low-power IR; catalytic costs battery.</li>
+      <li>Whatever you choose: the maintenance regime in our <a href="calibration-bump-testing.html">calibration explainer</a> is what keeps the choice honest.</li>
+    </ul>
+  </div>
+
+  <p>The pattern to notice is that the technologies fail in opposite directions: catalytic sensors fail <em>silent and low</em> when poisoned, IR fails <em>blind to one specific gas</em>, electrochemical cells fail <em>tired and talkative</em> with cross-talk. A well-designed plant uses that knowledge — mixing technologies at critical points so that no single failure mode owns the whole safety case.</p>
+</article>
+
+<footer class="site">
+  <div class="wrap">
+    <div class="cols">
+      <div>
+        <h4>Read</h4>
+        <ul>
+          <li><a href="choosing-fixed-gas-detector.html">Choosing a fixed detector</a></li>
+          <li><a href="calibration-bump-testing.html">Calibration &amp; bump testing</a></li>
+          <li><a href="sil-gas-detection.html">SIL in gas detection</a></li>
+          <li><a href="wireless-gas-detection.html">Wireless gas detection</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Site</h4>
+        <ul>
+          <li><a href="../about.html">About</a></li>
+          <li><a href="../privacy.html">Privacy</a></li>
+          <li><a href="../contact.html">Contact</a></li>
+        </ul>
+      </div>
+    </div>
+    <p class="fine">© 2026 The Gas Safety Post. Independent editorial content written from public industry knowledge.</p>
+  </div>
+</footer>
+</body>
+</html>

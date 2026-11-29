@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>How to Choose a Fixed Gas Detector for a New Plant — The Gas Safety Post</title>
+<meta name="description" content="A practical selection guide for fixed gas detection: start with the gases and the risk assessment, then sensor type, range, placement, environment, outputs and certification.">
+<link rel="canonical" href="https://the-gas-safety-post.pages.dev/en/articles/choosing-fixed-gas-detector.html">
+<link rel="alternate" hreflang="en" href="https://the-gas-safety-post.pages.dev/en/articles/choosing-fixed-gas-detector.html">
+<link rel="alternate" hreflang="zh" href="https://the-gas-safety-post.pages.dev/zh/articles/choosing-fixed-gas-detector.html">
+<meta property="og:type" content="article">
+<meta property="og:title" content="How to Choose a Fixed Gas Detector for a New Plant">
+<meta property="og:description" content="Start with the gases, not the catalogue: a step-by-step selection guide for fixed gas detection.">
+<link rel="stylesheet" href="../../assets/style.css">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"Article","headline":"How to Choose a Fixed Gas Detector for a New Plant","inLanguage":"en","datePublished":"2026-11-29","author":{"@type":"Organization","name":"The Gas Safety Post"},"publisher":{"@type":"Organization","name":"The Gas Safety Post"},"mainEntityOfPage":"https://the-gas-safety-post.pages.dev/en/articles/choosing-fixed-gas-detector.html","description":"A practical selection guide for fixed gas detection: gases first, then sensor type, range, placement, environment, outputs and certification."}
+</script>
+</head>
+<body>
+<header class="masthead">
+  <div class="wrap">
+    <span class="signal" aria-hidden="true"><i></i><i></i><i></i></span>
+    <div class="brand">The Gas Safety Post<small>Gas detection, explained</small></div>
+    <nav>
+      <a href="../">Home</a>
+      <a href="../about.html">About</a>
+      <a href="../contact.html">Contact</a>
+      <a class="lang" href="../../zh/articles/choosing-fixed-gas-detector.html" hreflang="zh">中文版</a>
+    </nav>
+  </div>
+</header>
+
+<p class="lang-switch">本页中文版：<a href="../../zh/articles/choosing-fixed-gas-detector.html" hreflang="zh">如何为新工厂选择固定式气体探测器</a></p>
+
+<article class="post">
+  <h1>How to Choose a Fixed Gas Detector for a New Plant</h1>
+  <p class="byline">Selection guide · The Gas Safety Post · 29 November 2026</p>
+
+  <p>Most bad gas-detection purchases start the same way: someone opens a catalogue, finds a detector with an impressive datasheet, and works backwards to justify it. Good purchases start somewhere else entirely — with the gases that can actually be present, where they can escape, and what you intend to do when the alarm sounds. The detector is the last decision, not the first. This guide walks through the decisions in the order they should be made.</p>
+
+  <h2>1. Start with the risk assessment, not the catalogue</h2>
+  <p>A fixed gas-detection system exists to detect specific releases in specific places early enough for a defined response — evacuation, ventilation, process shutdown, or simply investigation. Your plant's hazard and risk assessment (and, for new designs, the gas-mapping study that often accompanies it) should name the target gases, the credible leak sources, and the areas to be covered. If that document doesn't exist yet, the first purchase is not a detector; it is the assessment. Design codes such as GB/T 50493 in China and guidance such as the HSE's and CoGDEM's publications in the UK exist precisely to structure this step.</p>
+
+  <h2>2. List the target gases — and their behaviour</h2>
+  <p>For each target gas, note three things: its hazard (flammable, toxic, or oxygen displacement — sometimes all three), the concentration you need to detect, and how it behaves in air. Behaviour drives placement:</p>
+  <ul>
+    <li><strong>Lighter than air</strong> (methane, hydrogen, ammonia): gas rises and collects at high points, under roofs and in ceiling voids. Detectors go high, above or near the leak source.</li>
+    <li><strong>Heavier than air</strong> (LPG vapours, most solvent vapours, hydrogen sulfide is slightly heavier): gas sinks and spreads at low level, filling pits, trenches and sumps. Detectors go low — but not where they will be flooded, buried or driven over.</li>
+    <li><strong>Similar density to air</strong> (carbon monoxide): gas mixes readily; breathing-zone height is usually the sensible default.</li>
+  </ul>
+  <p>Also note the background: a detector asked to find a small toxic leak in an area with constant low-level background from the process itself will alarm itself into being ignored. Range and alarm philosophy have to fit the real atmosphere, not an idealised one.</p>
+
+  <h2>3. Choose the sensing technology per gas</h2>
+  <p>There is no universal sensor. Catalytic beads measure combustible gases in %LEL but need oxygen and can be poisoned. Infrared sees hydrocarbons without oxygen and shrugs off poisons, but is blind to hydrogen. Electrochemical cells measure toxic gases in parts per million but have finite lives and cross-sensitivities. We compare them in detail in <a href="sensor-technologies-compared.html">our sensor comparison</a> — the short version is: match the technology to the gas and the environment, and be suspicious of any single technology proposed for every point on the plant.</p>
+
+  <h2>4. Fix the range and alarm philosophy</h2>
+  <p>Ranges follow the hazard: 0–100% LEL for flammables, ppm ranges matched to the occupational exposure limit for toxics, 0–25% vol for oxygen. Alarm setpoints are a philosophy decision, not a datasheet default. A common convention for flammables is a low alarm early enough to investigate (often around 20% LEL) and a high alarm that triggers executive action (often around 40% LEL) — but the right numbers come from your response plan: how long does evacuation take, how fast can a release grow, how far is the detector from the source? An alarm nobody can act on in time is decoration.</p>
+
+  <h2>5. Engineer the environment, honestly</h2>
+  <p>Datasheets quote operating envelopes; plants provide weather, washdowns, vibration, corrosive vapours and forklift traffic. Check:</p>
+  <ul>
+    <li>Ingress protection (IP rating) against your actual washdown and dust conditions.</li>
+    <li>Temperature range at the mounting point — including sun load on a dark enclosure and process heat, not just the climate average.</li>
+    <li>Corrosives and sensor poisons in the atmosphere (silicones, sulfur compounds, halogenated solvents) — see the sensor comparison for why this can quietly kill catalytic sensors.</li>
+    <li>Accessibility for calibration and bump testing. A detector nobody can reach safely will not be maintained, whatever the manual says; plan the calibration access at design stage, not after commissioning.</li>
+  </ul>
+
+  <h2>6. Decide outputs and integration early</h2>
+  <p>A detector is one end of a chain. Decide what the signal has to do: local display and relays, 4–20 mA to a dedicated gas controller, digital bus (Modbus, HART) to a DCS, or voting arrangements (for example 2oo3) where the detection feeds a safety instrumented function. If the loop is claimed as part of a SIL-rated function, the detector choice, the controller and the proof-test regime all become one design problem — our <a href="sil-gas-detection.html">SIL explainer</a> covers what that really commits you to.</p>
+
+  <h2>7. Check certification for your jurisdiction and zone</h2>
+  <p>For hazardous areas, the detector needs explosion-protection certification that your jurisdiction recognises — ATEX/IECEx in much of the world, the Chinese explosion-protection certificate system (with CCC where applicable) in China, NEC/UL or FM schemes in North America — matched to the zone/division and gas group of the location. Performance approvals (for example EN 60079-29-1 for flammable-gas detectors, GB 12358 in China) are a separate question from explosion protection, and both matter. Keep the certificates' conditions of use in the design file: they often constrain installation in ways that surprise people later.</p>
+
+  <div class="ad-slot" data-slot="article-mid"><!-- Ad slot reserved. AdSense code is added only after approval. --></div>
+
+  <div class="checklist">
+    <h3>Specification checklist</h3>
+    <ul>
+      <li>Target gases named by the risk assessment, with leak sources and areas mapped</li>
+      <li>Gas behaviour (lighter/heavier than air) recorded for every point, driving mounting height</li>
+      <li>Sensing technology chosen per gas and per environment — poisons and cross-sensitivities checked</li>
+      <li>Ranges matched to LEL, exposure limits or oxygen thresholds; alarm setpoints tied to a response plan</li>
+      <li>IP rating, temperature and corrosives verified against real site conditions</li>
+      <li>Calibration and bump-test access physically possible at every point</li>
+      <li>Outputs, controller and voting defined; SIL claims treated as loop design, not a label</li>
+      <li>Explosion-protection and performance certificates valid for your jurisdiction, zone and gas group</li>
+      <li>Spares, calibration gas and consumables priced into the whole-life cost — not just the purchase price</li>
+    </ul>
+  </div>
+
+  <p>Do those nine things and the catalogue becomes the easy part: several manufacturers will have a compliant offering, and you can choose on support, spares and whole-life cost. Skip them, and you are buying lottery tickets with datasheets.</p>
+
+  <div class="note-box"><strong>A note on scope:</strong> this guide is an explainer, not a design service. New-plant gas detection design belongs with competent engineers working to your jurisdiction's codes — use this to ask them better questions.</div>
+</article>
+
+<footer class="site">
+  <div class="wrap">
+    <div class="cols">
+      <div>
+        <h4>Read</h4>
+        <ul>
+          <li><a href="calibration-bump-testing.html">Calibration &amp; bump testing</a></li>
+          <li><a href="sensor-technologies-compared.html">Sensor technologies compared</a></li>
+          <li><a href="sil-gas-detection.html">SIL in gas detection</a></li>
+          <li><a href="wireless-gas-detection.html">Wireless gas detection</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Site</h4>
+        <ul>
+          <li><a href="../about.html">About</a></li>
+          <li><a href="../privacy.html">Privacy</a></li>
+          <li><a href="../contact.html">Contact</a></li>
+        </ul>
+      </div>
+    </div>
+    <p class="fine">© 2026 The Gas Safety Post. Independent editorial content written from public industry knowledge.</p>
+  </div>
+</footer>
+</body>
+</html>
