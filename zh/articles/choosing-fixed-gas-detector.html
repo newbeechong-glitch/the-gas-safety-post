@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="zh">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>如何为新工厂选择固定式气体探测器 — 气体安全邮报</title>
+<meta name="description" content="固定式气体探测器选型指南：从风险评估和目标气体出发，依次定传感器原理、量程、布点、环境适应、信号集成与防爆认证。">
+<link rel="canonical" href="https://the-gas-safety-post.pages.dev/zh/articles/choosing-fixed-gas-detector.html">
+<link rel="alternate" hreflang="en" href="https://the-gas-safety-post.pages.dev/en/articles/choosing-fixed-gas-detector.html">
+<link rel="alternate" hreflang="zh" href="https://the-gas-safety-post.pages.dev/zh/articles/choosing-fixed-gas-detector.html">
+<meta property="og:type" content="article">
+<meta property="og:title" content="如何为新工厂选择固定式气体探测器">
+<meta property="og:description" content="先弄清要测什么气，再谈品牌型号：一套写进规格书之前的选型顺序。">
+<link rel="stylesheet" href="../../assets/style.css">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"Article","headline":"如何为新工厂选择固定式气体探测器","inLanguage":"zh","datePublished":"2026-11-29","author":{"@type":"Organization","name":"The Gas Safety Post"},"publisher":{"@type":"Organization","name":"The Gas Safety Post"},"mainEntityOfPage":"https://the-gas-safety-post.pages.dev/zh/articles/choosing-fixed-gas-detector.html","description":"固定式气体探测器选型指南：风险评估、目标气体、传感器原理、量程、布点、环境、集成与认证。"}
+</script>
+</head>
+<body>
+<header class="masthead">
+  <div class="wrap">
+    <span class="signal" aria-hidden="true"><i></i><i></i><i></i></span>
+    <div class="brand">气体安全邮报<small>The Gas Safety Post · 中文版</small></div>
+    <nav>
+      <a href="../">首页</a>
+      <a href="../about.html">关于</a>
+      <a href="../contact.html">联系</a>
+      <a class="lang" href="../../en/articles/choosing-fixed-gas-detector.html" hreflang="en">English</a>
+    </nav>
+  </div>
+</header>
+
+<p class="lang-switch">English version: <a href="../../en/articles/choosing-fixed-gas-detector.html" hreflang="en">How to Choose a Fixed Gas Detector for a New Plant</a></p>
+
+<article class="post">
+  <h1>如何为新工厂选择固定式气体探测器</h1>
+  <p class="byline">选型指南 · 气体安全邮报 · 2026 年 11 月 29 日</p>
+
+  <p>选型翻车，往往从第一步就注定了：打开样本，挑一台参数漂亮的探测器，再倒推理由。正确的顺序恰恰相反——先想清楚现场可能有什么气、从哪儿漏、报警之后谁做什么，探测器是最后一个才定的东西。这篇按决策的先后顺序，把固定式探测的选型走一遍。</p>
+
+  <h2>第一步：先有风险评估，再有设备清单</h2>
+  <p>气体探测系统不是装饰品，它的存在是为了在特定地点、足够早地发现特定泄漏，并触发一个预先定义好的响应：撤离、通风、切断、或者至少是有人去查看。所以新工厂的第一份文件不该是采购单，而应该是危险与风险评估——需要时再配一份气体分布（布点）研究。国内石油化工场景有 GB/T 50493 指导探测器的设置设计，其他行业也各有对应的设计规范。评估没做完之前，先别急着比价。</p>
+
+  <h2>第二步：列出目标气体，看清它的“脾气”</h2>
+  <p>对每种目标气体，记下三件事：危害类型（可燃、有毒、还是置换氧气——有时三者兼有）、需要测到的浓度水平、以及它在空气中的行为。行为决定布点：</p>
+  <ul>
+    <li><strong>比空气轻</strong>（甲烷、氢气、氨气）：泄漏后上浮，积聚在高处、屋顶下和吊顶空腔里。探测器装高位，靠近可能的泄漏源上方。</li>
+    <li><strong>比空气重</strong>（液化石油气蒸气、多数溶剂蒸气；硫化氢略重于空气）：泄漏后贴地扩散，灌进地坑、电缆沟和集水井。探测器装低位——但要避开会被水淹、被土埋、被车压的位置。</li>
+    <li><strong>与空气密度接近</strong>（一氧化碳）：容易与空气混合，装在人员呼吸带高度通常是合理选择。</li>
+  </ul>
+  <p>还有个常被忽略的现实：如果工艺本身让某个区域常年有低浓度背景气，那台为“小泄漏”设定的探测器会天天报警，报到没人理它为止。量程和报警策略必须贴合真实气氛，而不是理想气氛。</p>
+
+  <h2>第三步：按气体选传感器原理</h2>
+  <p>没有万能传感器。催化燃烧式测可燃气体 %LEL，但需要氧气、会被毒化；红外式不怕缺氧、不怕中毒，却对氢气完全无感；电化学式测 ppm 级毒气，却寿命有限、有交叉干扰。三种原理的详细对比见本站《<a href="sensor-technologies-compared.html">电化学、红外、催化燃烧三种传感器，到底差在哪</a>》。原则只有一句：原理对气体、对环境匹配；谁要是拿同一种原理包打全厂所有测点，先打个问号。</p>
+
+  <h2>第四步：量程和报警值是“响应哲学”，不是出厂默认</h2>
+  <p>量程跟着危害走：可燃气体 0～100%LEL，毒气按职业接触限值选 ppm 量程，氧气 0～25%VOL。报警值的设定要回答一个问题：报警响起之后，现场的人来不来得及做完该做的事？可燃气体常见的思路是一级报警留出调查处置的余量（不少项目取 20%LEL 上下）、二级报警触发联动动作（常在 40%LEL 上下），但具体数字必须由你的响应预案反推：撤离要多久、泄漏能涨多快、探测器离泄漏源多远。来不及响应的报警，只是噪音。</p>
+
+  <h2>第五步：环境条件，按现场的实话核</h2>
+  <p>样本写的是实验室里的防护等级，现场给的是冲洗水、粉尘、振动、腐蚀性蒸气和叉车。请逐条核对：</p>
+  <ul>
+    <li>防护等级（IP）是否扛得住你现场的冲洗和粉尘；</li>
+    <li>安装点的实际温度——包括深色外壳的日晒升温和工艺热源，而不只是当地气温；</li>
+    <li>空气里有没有传感器杀手：硅氧烷、含硫化合物、卤代溶剂等（原因见传感器对比一文）；</li>
+    <li>标定和通气测试够不够得着。人上不去的地方，维护就落不了地——这个问题必须在设计阶段解决，不能等投产后认账。</li>
+  </ul>
+
+  <h2>第六步：信号与联动，早定</h2>
+  <p>探测器只是链条的一头。信号要去哪儿：就地声光和继电器、4～20mA 进气体报警控制器、Modbus/HART 进 DCS，还是要参与安全仪表功能的表决（如 2oo3）？如果这条回路被声称为 SIL 等级的一部分，那探测器选型、逻辑控制器和检验测试制度就变成同一个设计问题——本站《<a href="sil-gas-detection.html">气体探测里的 SIL</a>》专门讲这笔账。</p>
+
+  <h2>第七步：认证，对着你的辖区和分区查</h2>
+  <p>爆炸危险场所用的探测器，防爆合格证必须被你所在辖区认可，并与现场的分区、气体组别匹配：国内看防爆合格证（及适用的 CCC 要求），出口或外资项目常见 ATEX/IECEx，北美是 NEC 体系下的 UL/FM 等。另外，测得准不准是另一套评价：可燃气体探测器的性能要求国内看 GB 12358，欧洲有 EN 60079-29-1——防爆与性能，两本账都要对。证书的“使用条件”也要归档，后期安装方式被它约束的情况并不少见。</p>
+
+  <div class="ad-slot" data-slot="article-mid"><!-- 广告位预留。AdSense 审核通过后才加入广告代码。 --></div>
+
+  <div class="checklist">
+    <h3>规格书自查清单</h3>
+    <ul>
+      <li>目标气体由风险评估点名，泄漏源和覆盖区域有图可查</li>
+      <li>每种气体的密度行为有记录，并决定了安装高度</li>
+      <li>传感器原理按气体、按环境逐点选定，毒化与交叉干扰查过</li>
+      <li>量程与职业接触限值/LEL/氧含量阈值匹配；报警值与响应预案挂钩</li>
+      <li>防护等级、温度、腐蚀介质按现场真实条件核过</li>
+      <li>每个测点都能实际够得着做标定和通气测试</li>
+      <li>输出、控制器、表决方式已定；涉及 SIL 时按整条回路设计，不看单机标签</li>
+      <li>防爆证与性能评价对辖区、分区、气体组别都有效</li>
+      <li>备件、标气、耗材计入全生命周期成本，而不是只比采购单价</li>
+    </ul>
+  </div>
+
+  <p>这九条走完，翻样本反而是最轻松的一步：合规的产品通常不止一家，最后拼的是服务、备件和全周期成本。跳过它们，买到的就是印着参数表的彩票。</p>
+
+  <div class="note-box"><strong>说明：</strong>本文是科普讲解，不是设计文件。新工厂的气体探测设计应由具备资质的工程师按现行规范完成，本文的用途是帮你向他们提出更好的问题。</div>
+</article>
+
+<footer class="site">
+  <div class="wrap">
+    <div class="cols">
+      <div>
+        <h4>阅读</h4>
+        <ul>
+          <li><a href="calibration-bump-testing.html">标定与功能测试</a></li>
+          <li><a href="sensor-technologies-compared.html">三种传感器对比</a></li>
+          <li><a href="sil-gas-detection.html">气体探测与 SIL</a></li>
+          <li><a href="wireless-gas-detection.html">无线气体探测</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>本站</h4>
+        <ul>
+          <li><a href="../about.html">关于</a></li>
+          <li><a href="../privacy.html">隐私政策</a></li>
+          <li><a href="../contact.html">联系我们</a></li>
+        </ul>
+      </div>
+    </div>
+    <p class="fine">© 2026 气体安全邮报（The Gas Safety Post）。本站内容为基于公开行业知识的原创编辑内容。</p>
+  </div>
+</footer>
+</body>
+</html>

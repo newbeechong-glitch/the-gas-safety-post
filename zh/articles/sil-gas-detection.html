@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="zh">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>气体探测里的 SIL：它到底说了什么、没说什么 — 气体安全邮报</title>
+<meta name="description" content="SIL 评的是安全功能（整条回路），不是某台探测器的等级。“SIL 可用”与回路达标的区别、检验测试的承诺，用一篇讲清。">
+<link rel="canonical" href="https://the-gas-safety-post.pages.dev/zh/articles/sil-gas-detection.html">
+<link rel="alternate" hreflang="en" href="https://the-gas-safety-post.pages.dev/en/articles/sil-gas-detection.html">
+<link rel="alternate" hreflang="zh" href="https://the-gas-safety-post.pages.dev/zh/articles/sil-gas-detection.html">
+<meta property="og:type" content="article">
+<meta property="og:title" content="气体探测里的 SIL：它到底说了什么、没说什么">
+<meta property="og:description" content="SIL 属于安全功能，不属于产品标签。IEC 61508 的思路怎么落到气体探测上。">
+<link rel="stylesheet" href="../../assets/style.css">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"Article","headline":"气体探测里的 SIL：它到底说了什么、没说什么","inLanguage":"zh","datePublished":"2026-11-29","author":{"@type":"Organization","name":"The Gas Safety Post"},"publisher":{"@type":"Organization","name":"The Gas Safety Post"},"mainEntityOfPage":"https://the-gas-safety-post.pages.dev/zh/articles/sil-gas-detection.html","description":"安全完整性等级的含义、为何 SIL 属于回路而非单机、以及审查 SIL 宣称时该问的问题。"}
+</script>
+</head>
+<body>
+<header class="masthead">
+  <div class="wrap">
+    <span class="signal" aria-hidden="true"><i></i><i></i><i></i></span>
+    <div class="brand">气体安全邮报<small>The Gas Safety Post · 中文版</small></div>
+    <nav>
+      <a href="../">首页</a>
+      <a href="../about.html">关于</a>
+      <a href="../contact.html">联系</a>
+      <a class="lang" href="../../en/articles/sil-gas-detection.html" hreflang="en">English</a>
+    </nav>
+  </div>
+</header>
+
+<p class="lang-switch">English version: <a href="../../en/articles/sil-gas-detection.html" hreflang="en">SIL in Gas Detection: What It Means and What It Doesn't</a></p>
+
+<article class="post">
+  <h1>气体探测里的 SIL：它到底说了什么、没说什么</h1>
+  <p class="byline">功能安全 · 气体安全邮报 · 2026 年 11 月 29 日</p>
+
+  <p>“SIL 2”大概是气体探测行业里印得最自信、理解得最含糊的四个字。它出现在样本、标书和销售幻灯片上，像是探测器的一个等级，跟 IP66、温度组别并列。它不是。SIL（安全完整性等级）评的是一个<em>安全功能</em>——一整条回路的整体表现，依据是 IEC 61508 标准族（过程工业的应用标准是 IEC 61511，国内有对应的 GB/T 21109 系列）。把这一句想通，市场上大半的混乱就散了。</p>
+
+  <h2>SIL 到底在描述什么</h2>
+  <p>安全仪表功能（SIF）是一个定义明确的保护动作：<em>当检测到这个条件，在这个时间内，完成那个响应</em>。放到气体探测里，典型的一条是：“压缩机厂房确认高浓度可燃气时，切断进料并启动事故通风。”给这条功能定的 SIL，描述的是它必须有多可靠——在按需（低要求）模式下，用“需要它动作时平均失效概率”（PFDavg）来表示。分档是标准化的，值得记住：</p>
+  <table class="spec">
+    <tr><th>等级</th><th>PFDavg（低要求模式）</th><th>大白话</th></tr>
+    <tr><td>SIL 1</td><td>0.01 ～ &lt;0.1</td><td>需要时失效概率最高约十分之一</td></tr>
+    <tr><td>SIL 2</td><td>0.001 ～ &lt;0.01</td><td>百分之一到千分之一之间</td></tr>
+    <tr><td>SIL 3</td><td>0.0001 ～ &lt;0.001</td><td>千分之一到万分之一之间</td></tr>
+    <tr><td>SIL 4</td><td>0.00001 ～ &lt;0.0001</td><td>过程工业实践中极少使用</td></tr>
+  </table>
+  <p>一条功能该定哪个等级，来自风险评估：后果有多严重、需求来得多频繁、其他保护层已经挡了多少。它是危害分析的输出，不是谁钱多谁就买最高档的购物偏好。</p>
+
+  <h2>为什么单台探测器不可能“是 SIL 2”</h2>
+  <p>回路里有传感器、逻辑控制器、最终元件（切断阀、通风机启动回路、报警器）、线缆、电源——还有让这一切在几十年里保持诚实的检验测试制度。回路的 PFDavg 由每个元件的失效数据、表决结构（1oo1、1oo2、2oo3 等）、诊断能力和检验测试的周期与覆盖率共同算出。一台再好的探测器，配上一只从不检验的切断阀，交付的是那只阀的可靠性，不是探测器的。</p>
+  <p>那么样本上写“SIL 2”到底是什么意思？通常是两件正当事情之一：</p>
+  <ul>
+    <li><strong>“SIL 可用”（suitable for SIL 2）：</strong>该设备经过评估（常由独立机构），具备系统性能力和硬件指标——失效率、安全失效分数、FMEDA 数据等——允许回路设计者把它用在该等级的功能里，并附带使用条件。</li>
+    <li><strong>被认证的子系统：</strong>较少见，某个明确的“探测器+变送器”组合持有证书，附带具体使用条件。</li>
+  </ul>
+  <p>两者都是回路计算的<em>输入</em>，都不是“你这条回路达到 SIL 2”的承诺。标书里写“探测器须为 SIL 2”，技术上站得住的读法是：“探测器须具备用于 SIL 2 功能的认证资质，且回路须经验证达到目标等级”——后半句是买方自己的工程作业，不是厂商的标签。</p>
+
+  <h2>SIL 管不到的事</h2>
+  <ul>
+    <li><strong>测不测得到。</strong>SIL 不回答“泄漏的气体能不能飘到探测器跟前”。布点和气体分布研究——见本站《<a href="choosing-fixed-gas-detector.html">选型指南</a>》——主导着真实世界里的有效性，却完全在 SIL 算术之外。</li>
+    <li><strong>测得准不准。</strong>SIL 评估不是测量性能认证。仪器测气准不准，看的是 EN 60079-29-1、GB 12358 这类性能标准；功能靠不靠谱，看的是 IEC 61508。两本账，一条回路都要。</li>
+    <li><strong>免维护。</strong>恰恰相反：PFDavg 的计算以“按声明的周期和覆盖率做检验测试”为前提。测试不做，纸面上的 SIL 就已经蒸发了——只是文件自己不知道。</li>
+    <li><strong>所有气体探测场合。</strong>大量气体探测是“报警+人员响应”或一般区域监测，根本不声称为 SIF。这完全正当——前提是事后在审计或事故报告里，没人把它们追认为 SIL 功能。</li>
+  </ul>
+
+  <div class="ad-slot" data-slot="article-mid"><!-- 广告位预留。AdSense 审核通过后才加入广告代码。 --></div>
+
+  <div class="checklist">
+    <h3>拆穿 SIL 宣称的六个问题</h3>
+    <ul>
+      <li>“这个 SIL 说的是<em>哪条功能</em>？”——让对方把回路、触发条件和响应动作说完整。</li>
+      <li>“设备是‘可用于该等级回路’的认证吗？谁发的？证书和使用条件给我看。”</li>
+      <li>“我做回路计算要的 FMEDA / 失效率数据在哪儿？”</li>
+      <li>“宣称的性能假设检验测试周期和覆盖率是多少——我的维护队伍真能做到吗？”</li>
+      <li>“回路里哪些部分不在这个宣称范围内？”（逻辑控制器？最终元件？电源？）</li>
+      <li>“分开问：这台探测器的测量性能评价（GB 12358 等）是什么情况？”</li>
+    </ul>
+  </div>
+
+  <p>用对了，SIL 是把可靠性预算花在风险真正需要之处的纪律；用成标签，它就是昂贵的装饰。区别只在一件事：有没有人真正握着那份回路计算和那张检验测试日程表。如果那个人是你，这六个问题就是你的起点装备。</p>
+
+  <div class="note-box"><strong>说明：</strong>本文是背景科普，不构成任何功能安全评估。SIL 定级与验证应由有资质的人员按现行标准完成。</div>
+</article>
+
+<footer class="site">
+  <div class="wrap">
+    <div class="cols">
+      <div>
+        <h4>阅读</h4>
+        <ul>
+          <li><a href="choosing-fixed-gas-detector.html">固定式探测器选型</a></li>
+          <li><a href="calibration-bump-testing.html">标定与功能测试</a></li>
+          <li><a href="sensor-technologies-compared.html">三种传感器对比</a></li>
+          <li><a href="wireless-gas-detection.html">无线气体探测</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>本站</h4>
+        <ul>
+          <li><a href="../about.html">关于</a></li>
+          <li><a href="../privacy.html">隐私政策</a></li>
+          <li><a href="../contact.html">联系我们</a></li>
+        </ul>
+      </div>
+    </div>
+    <p class="fine">© 2026 气体安全邮报（The Gas Safety Post）。本站内容为基于公开行业知识的原创编辑内容。</p>
+  </div>
+</footer>
+</body>
+</html>

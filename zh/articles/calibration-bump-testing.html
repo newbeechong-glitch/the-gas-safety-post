@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="zh">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>标定与功能测试（撞击测试），到底有什么区别 — 气体安全邮报</title>
+<meta name="description" content="功能测试问“它还醒着吗”，标定问“它说得准吗”。两种检查各证明什么、多久做一次，GB 12358 与检定规程的要求框架。">
+<link rel="canonical" href="https://the-gas-safety-post.pages.dev/zh/articles/calibration-bump-testing.html">
+<link rel="alternate" hreflang="en" href="https://the-gas-safety-post.pages.dev/en/articles/calibration-bump-testing.html">
+<link rel="alternate" hreflang="zh" href="https://the-gas-safety-post.pages.dev/zh/articles/calibration-bump-testing.html">
+<meta property="og:type" content="article">
+<meta property="og:title" content="标定与功能测试（撞击测试），到底有什么区别">
+<meta property="og:description" content="一个问“它还醒着吗”，一个问“它说得准吗”——两种检查不能互相替代。">
+<link rel="stylesheet" href="../../assets/style.css">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"Article","headline":"标定与功能测试（撞击测试），到底有什么区别","inLanguage":"zh","datePublished":"2026-11-29","author":{"@type":"Organization","name":"The Gas Safety Post"},"publisher":{"@type":"Organization","name":"The Gas Safety Post"},"mainEntityOfPage":"https://the-gas-safety-post.pages.dev/zh/articles/calibration-bump-testing.html","description":"功能测试与标定的区别、频次框架，以及 GB 12358 与计量检定规程的要求脉络。"}
+</script>
+</head>
+<body>
+<header class="masthead">
+  <div class="wrap">
+    <span class="signal" aria-hidden="true"><i></i><i></i><i></i></span>
+    <div class="brand">气体安全邮报<small>The Gas Safety Post · 中文版</small></div>
+    <nav>
+      <a href="../">首页</a>
+      <a href="../about.html">关于</a>
+      <a href="../contact.html">联系</a>
+      <a class="lang" href="../../en/articles/calibration-bump-testing.html" hreflang="en">English</a>
+    </nav>
+  </div>
+</header>
+
+<p class="lang-switch">English version: <a href="../../en/articles/calibration-bump-testing.html" hreflang="en">Calibration and Bump Testing, Explained</a></p>
+
+<article class="post">
+  <h1>标定与功能测试（撞击测试），到底有什么区别</h1>
+  <p class="byline">维护实务 · 气体安全邮报 · 2026 年 11 月 29 日</p>
+
+  <p>在气体探测的维护现场，最容易被混着用的两个词，就是“标定”和“功能测试”（外企体系里常叫 bump test，国内也有人直译为“撞击测试”或通气检查）。班前会上混着说，规程里混着写，可它们根本不是一回事：证明的东西不同，替代关系不存在。真出了事，调查报告里这两个词是要分开算账的。</p>
+
+  <h2>功能测试：问一句“还醒着吗”</h2>
+  <p>功能测试，是拿已知浓度的目标气体短暂地通给传感器，确认三件事：气路没堵、传感器在可接受的时间内有响应、声光报警和输出继电器真的动作。整个过程不做任何调整，结论只有合格/不合格。它要回答的问题是：<em>此刻真有气体漏到这台探测器跟前，人能不能知道？</em></p>
+  <p>它的价值在于抓“两次标定之间悄悄发生的故障”：粉尘堵了烧结罩、虫子在采样管里做了窝、传感器在某个周二已经死了。便携式仪器，厂商和安全机构的一致建议是每个班次使用前做功能测试；固定式探测器，则要定期把气体真正通到传感器头上做功能验证——在控制室里点一下“模拟报警”，测的只是线路，不是传感器。</p>
+
+  <h2>标定：问一句“说得准吗”</h2>
+  <p>标定是拿已知浓度的气体和仪器的读数比对，并<em>调整</em>仪器让读数回到真值。它分两半：</p>
+  <ul>
+    <li><strong>零点：</strong>在洁净空气中（或环境空气不可信时用合格的零气）设定基准。</li>
+    <li><strong>量程（跨度）：</strong>通入有证标准气体，调整增益，让显示值与标气浓度一致。</li>
+  </ul>
+  <p>注意，一台探测器完全可以功能测试“合格”、标定却不合格：它对气体有反应、报警也响，但读数整体偏低两成——每次真实泄漏都被它说小了。功能测试发现不了这件事，标定才行。反过来也成立：刚标定完的仪器，如果气路被堵，照样测不到气。所以两种检查谁也替代不了谁。</p>
+
+  <h2>多久做一次？标准给的是框架，不是统一数字</h2>
+  <p>凡是张口就给“全行业统一周期”的说法，都要先打个问号。各标准体系的共同框架是这样的：</p>
+  <ul>
+    <li><strong>厂商说明书是基线。</strong>EN 60079-29-2（可燃气体探测器的选型、安装、使用与维护指南）把维护要求建立在厂商给出的标定周期之上，再由使用方根据现场实际环境修正。国内 GB 12358 规定的是工业环境气体探测器与报警器的性能要求；用于贸易结算、执法等场景的仪器，还有计量检定这一层——比如可燃气体检测报警器有专门的检定规程（JJG 693），按规程周期送检或现场检定，这是法制计量要求，和日常标定是两套账。</li>
+    <li><strong>环境决定修正方向。</strong>毒物、高湿、极端温度、频繁接触高浓度气体，都会让传感器漂移得更快。判断周期合不合适的依据在你自己的记录里：如果仪器每次标定都大幅超差才调回来，说明周期已经太长了，跟说明书印多少没关系。</li>
+    <li><strong>事件触发，不看日历。</strong>经历过高浓度气体冲击、跌落撞击、更换传感器，或者功能测试不合格——任何一条出现，仪器都要先做完整标定（或维修）才能回到岗位。</li>
+    <li><strong>功能测试不合格 = 立即标定或维修。</strong>功能测试是警戒线，标定是响应动作。早班功能测试没过的便携仪，不能“先拿进去凑合用着”。</li>
+  </ul>
+
+  <h2>别忘了：标气本身也是系统的一部分</h2>
+  <p>两种检查都建立在气体可信之上。用厂商指定浓度的有证标准气体，在有效期内，配正确的减压阀和流量。过期气瓶、“差不多”的替代气，产出的是纸面合规，不是安全。用替代气体交叉标定（cross-calibration）在厂商公开发布了修正系数时是正经方法，没有系数时就是误差来源。</p>
+
+  <div class="ad-slot" data-slot="article-mid"><!-- 广告位预留。AdSense 审核通过后才加入广告代码。 --></div>
+
+  <div class="checklist">
+    <h3>一套站得住的维护节奏</h3>
+    <ul>
+      <li>便携仪：每班使用前做功能测试；按厂商周期标定；功能测试不合格先标定再上岗</li>
+      <li>固定式：定期在传感器处做通气功能验证；按厂商周期标定，并用现场漂移记录修正周期</li>
+      <li>每次标定记录“调整前读数”——漂移档案是你将来调整周期的唯一依据</li>
+      <li>标气有证、在有效期内；减压阀与流量正确；修正系数只用厂商公布的</li>
+      <li>功能测试不合格的仪器立即停用，直到标定合格或维修完成，没有“先用着”的口子</li>
+      <li>记录留全：事故调查时，标定档案就是这台探测器的证词</li>
+    </ul>
+  </div>
+
+  <p>气体探测器很少轰轰烈烈地坏，它们的典型死法是漂移、堵塞、悄无声息地失效在角落里。功能测试问“醒着吗”，标定问“诚实吗”——两个问题都按节奏问到的工厂，一般不需要事后去问第三个问题。</p>
+</article>
+
+<footer class="site">
+  <div class="wrap">
+    <div class="cols">
+      <div>
+        <h4>阅读</h4>
+        <ul>
+          <li><a href="choosing-fixed-gas-detector.html">固定式探测器选型</a></li>
+          <li><a href="sensor-technologies-compared.html">三种传感器对比</a></li>
+          <li><a href="sil-gas-detection.html">气体探测与 SIL</a></li>
+          <li><a href="wireless-gas-detection.html">无线气体探测</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>本站</h4>
+        <ul>
+          <li><a href="../about.html">关于</a></li>
+          <li><a href="../privacy.html">隐私政策</a></li>
+          <li><a href="../contact.html">联系我们</a></li>
+        </ul>
+      </div>
+    </div>
+    <p class="fine">© 2026 气体安全邮报（The Gas Safety Post）。本站内容为基于公开行业知识的原创编辑内容；具体操作请以现行标准原文与设备厂商说明书为准。</p>
+  </div>
+</footer>
+</body>
+</html>

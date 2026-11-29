@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="zh">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>电化学、红外、催化燃烧三种传感器，到底差在哪 — 气体安全邮报</title>
+<meta name="description" content="三种主流气体传感器原理的诚实对比：工作原理、长处，以及各自不写在样本上的短板——毒化、缺氧、交叉干扰与测不到的气体。">
+<link rel="canonical" href="https://the-gas-safety-post.pages.dev/zh/articles/sensor-technologies-compared.html">
+<link rel="alternate" hreflang="en" href="https://the-gas-safety-post.pages.dev/en/articles/sensor-technologies-compared.html">
+<link rel="alternate" hreflang="zh" href="https://the-gas-safety-post.pages.dev/zh/articles/sensor-technologies-compared.html">
+<meta property="og:type" content="article">
+<meta property="og:title" content="电化学、红外、催化燃烧三种传感器，到底差在哪">
+<meta property="og:description" content="每种原理都有样本上不写的短板。这篇把三种主流传感器摆在一起说透。">
+<link rel="stylesheet" href="../../assets/style.css">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"Article","headline":"电化学、红外、催化燃烧三种传感器，到底差在哪","inLanguage":"zh","datePublished":"2026-11-29","author":{"@type":"Organization","name":"The Gas Safety Post"},"publisher":{"@type":"Organization","name":"The Gas Safety Post"},"mainEntityOfPage":"https://the-gas-safety-post.pages.dev/zh/articles/sensor-technologies-compared.html","description":"催化燃烧、红外、电化学三种气体传感器的工作原理、长处、毒化与交叉干扰、盲区对比。"}
+</script>
+</head>
+<body>
+<header class="masthead">
+  <div class="wrap">
+    <span class="signal" aria-hidden="true"><i></i><i></i><i></i></span>
+    <div class="brand">气体安全邮报<small>The Gas Safety Post · 中文版</small></div>
+    <nav>
+      <a href="../">首页</a>
+      <a href="../about.html">关于</a>
+      <a href="../contact.html">联系</a>
+      <a class="lang" href="../../en/articles/sensor-technologies-compared.html" hreflang="en">English</a>
+    </nav>
+  </div>
+</header>
+
+<p class="lang-switch">English version: <a href="../../en/articles/sensor-technologies-compared.html" hreflang="en">Electrochemical vs Infrared vs Catalytic Sensors: An Honest Comparison</a></p>
+
+<article class="post">
+  <h1>电化学、红外、催化燃烧三种传感器，到底差在哪</h1>
+  <p class="byline">技术原理 · 气体安全邮报 · 2026 年 11 月 29 日</p>
+
+  <p>问一屋子仪表工程师“哪种传感器最好”，这场争论能吵过一杯咖啡还不散。实话是：催化燃烧、红外、电化学这三种主流原理，各自有一件做得极好的事，和一件悄悄做不好的事；而且每种都有一个样本上永远不会印的失效模式。这篇不按样本，按维护预算的真实体验，把它们摆在一起比。</p>
+
+  <h2>催化燃烧式：测可燃气的老将</h2>
+  <p><strong>原理。</strong>涂有催化剂的元件被加热，可燃气体在它表面无焰燃烧，热量改变元件电阻，变化量换算成 %LEL 浓度。</p>
+  <p><strong>长处。</strong>对几乎所有可燃气体都有响应，包括氢气；结构简单、技术成熟、价格便宜、响应快，各种形态的探测器里都有它。</p>
+  <p><strong>样本上不写的短板：</strong></p>
+  <ul>
+    <li><strong>离不开氧气。</strong>燃烧需要氧。在惰化或缺氧环境里，它会读数偏低甚至完全没反应——而那种环境里恰恰可能积着高浓度可燃气。</li>
+    <li><strong>会被“毒死”。</strong>硅氧烷（密封胶、润滑剂里常见）、含硫化合物、铅、卤代物会让催化剂永久失活。最阴险的是：中毒看不出来，传感器外观一切正常，只是读数越来越低。硫化氢等还会造成暂时的抑制。</li>
+    <li><strong>它测的是“有可燃气”，不是“是哪种气”。</strong>对不同气体的响应灵敏度不同，用甲烷标定的仪器测重烃会偏低，必须用修正系数。</li>
+    <li><strong>高浓度冲击会伤它。</strong>远超 LEL 的气体可能让元件性能受损，某些设计在超量程时读数行为还会反直觉。</li>
+  </ul>
+
+  <h2>红外式：烃类气体的专家</h2>
+  <p><strong>原理。</strong>烃类分子会在特定波长吸收红外光。探测器让红外光穿过气样（点式），或沿一条开放光路照射（开路式），测吸收掉多少。</p>
+  <p><strong>长处。</strong>不需要氧气，惰性气氛里照样工作；不燃烧、不消耗，没有催化剂可毒；现代产品光路污染能自检报警。开路式还能用 LEL·m 盯住一整条管廊或罐区边界，而不是一个点。</p>
+  <p><strong>样本上不写的短板：</strong></p>
+  <ul>
+    <li><strong>测不到氢气。</strong>氢气在可用红外波段没有吸收。这句话在氢能项目遍地开花的今天，值得加粗。</li>
+    <li><strong>同样有气体间灵敏度差异。</strong>标定气体和修正系数一样不能省。</li>
+    <li><strong>光学窗口会脏。</strong>灰尘、冷凝、结冰、昆虫都会衰减光路。好的设计能检出并报告，被忽视的设计只会慢慢漂。</li>
+    <li><strong>成本与功耗。</strong>点式红外传统上比催化元件贵、耗电也高——对无线和便携设备，这是实打实的约束。</li>
+  </ul>
+
+  <h2>电化学式：毒气测量的主力</h2>
+  <p><strong>原理。</strong>目标气体在电解液中的电极上发生反应，产生与浓度成正比的电流。CO、H₂S、Cl₂、NH₃、SO₂ 等 ppm 级毒气的主力，氧气传感器多用其原电池变型。</p>
+  <p><strong>长处。</strong>在职业接触限值所在的低 ppm 区间灵敏，选择性大体够用，功耗极低（便携和无线的最爱），单点价格便宜。</p>
+  <p><strong>样本上不写的短板：</strong></p>
+  <ul>
+    <li><strong>它是耗材。</strong>电解液会干涸、反应物会耗尽，寿命通常以年计，且终点未必报信。换芯要像标气一样进预算。</li>
+    <li><strong>交叉干扰是真的。</strong>H₂S 传感器可能对氢气有响应，CO 传感器对氢气的响应相当可观——每种电化学传感器的干扰表都印在说明书的小字里。混合气体场合，读数是证据，不是圣旨。</li>
+    <li><strong>怕极端环境。</strong>过干、过湿、温度极端都会推着零点走；严苛工况下电解液还有泄漏或干涸的风险。</li>
+    <li><strong>高浓度会“噎住”。</strong>一大口浓气能让电芯饱和，恢复需要时间——这段时间里显示值未必反映仍然危险的真实气氛。</li>
+  </ul>
+
+  <table class="spec">
+    <tr><th>问题</th><th>催化燃烧</th><th>红外</th><th>电化学</th></tr>
+    <tr><td>典型用途</td><td>可燃气，%LEL</td><td>烃类，%LEL / LEL·m</td><td>毒气与氧气，ppm / %VOL</td></tr>
+    <tr><td>能测氢气？</td><td>能</td><td><strong>不能</strong></td><td>需氢气专用电芯</td></tr>
+    <tr><td>需要氧气？</td><td><strong>需要</strong></td><td>不需要</td><td>氧电芯测的就是氧；其余大体不依赖</td></tr>
+    <tr><td>中毒风险</td><td><strong>高</strong>（硅氧烷、硫等）</td><td>无（改为光路污染问题）</td><td>低；问题在交叉干扰</td></tr>
+    <tr><td>是耗材吗</td><td>元件会老化，中毒会减寿</td><td>无消耗元件</td><td><strong>是</strong>——电芯就是备件</td></tr>
+    <tr><td>功耗</td><td>中（元件需加热）</td><td>中到高</td><td>低</td></tr>
+    <tr><td>典型盲区</td><td>惰性气氛；中毒后读数偏低且无声</td><td>氢气；窗口污染</td><td>干扰气体；寿命末期漂移</td></tr>
+  </table>
+
+  <div class="ad-slot" data-slot="article-mid"><!-- 广告位预留。AdSense 审核通过后才加入广告代码。 --></div>
+
+  <div class="checklist">
+    <h3>一分钟选型口诀</h3>
+    <ul>
+      <li>画面里有氢气？催化燃烧（或氢专用电芯）——红外直接出局。</li>
+      <li>惰化容器、缺氧区域？烃类用红外；催化式在里面会骗你。</li>
+      <li>工艺空气里有硅氧烷或硫？要么给催化中毒留足预算，要么换红外。</li>
+      <li>ppm 级毒气？电化学——先翻它的交叉干扰表，再决定信不信它旁边的其他气体。</li>
+      <li>无线或便携？功耗把你推向电化学和现代低功耗红外，催化式最吃电池。</li>
+      <li>选完之后：靠《<a href="calibration-bump-testing.html">标定与功能测试</a>》里的维护节奏，把选择长期兑现。</li>
+    </ul>
+  </div>
+
+  <p>值得记住的是三种原理的失效方向正好相反：催化式是“悄悄读低”，红外是“对一种气全盲”，电化学是“老了还话多”（交叉串扰）。设计得好的工厂会利用这一点——在关键测点混用不同原理，不让任何一种失效模式独占整个安全论证。</p>
+</article>
+
+<footer class="site">
+  <div class="wrap">
+    <div class="cols">
+      <div>
+        <h4>阅读</h4>
+        <ul>
+          <li><a href="choosing-fixed-gas-detector.html">固定式探测器选型</a></li>
+          <li><a href="calibration-bump-testing.html">标定与功能测试</a></li>
+          <li><a href="sil-gas-detection.html">气体探测与 SIL</a></li>
+          <li><a href="wireless-gas-detection.html">无线气体探测</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>本站</h4>
+        <ul>
+          <li><a href="../about.html">关于</a></li>
+          <li><a href="../privacy.html">隐私政策</a></li>
+          <li><a href="../contact.html">联系我们</a></li>
+        </ul>
+      </div>
+    </div>
+    <p class="fine">© 2026 气体安全邮报（The Gas Safety Post）。本站内容为基于公开行业知识的原创编辑内容。</p>
+  </div>
+</footer>
+</body>
+</html>

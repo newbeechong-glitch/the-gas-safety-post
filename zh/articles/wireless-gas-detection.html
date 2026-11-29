@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="zh">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>无线气体探测：协议、无线电核准与电池的实话 — 气体安全邮报</title>
+<meta name="description" content="WirelessHART 与 ISA100 用大白话讲清；为什么防爆合格证管不了无线电核准；电池寿命与发送间隔的交易；采购前该问的问题清单。">
+<link rel="canonical" href="https://the-gas-safety-post.pages.dev/zh/articles/wireless-gas-detection.html">
+<link rel="alternate" hreflang="en" href="https://the-gas-safety-post.pages.dev/en/articles/wireless-gas-detection.html">
+<link rel="alternate" hreflang="zh" href="https://the-gas-safety-post.pages.dev/zh/articles/wireless-gas-detection.html">
+<meta property="og:type" content="article">
+<meta property="og:title" content="无线气体探测：协议、无线电核准与电池的实话">
+<meta property="og:description" content="无线电核准和防爆认证是两本账；电池寿命是拿发送间隔换的。">
+<link rel="stylesheet" href="../../assets/style.css">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"Article","headline":"无线气体探测：协议、无线电核准与电池的实话","inLanguage":"zh","datePublished":"2026-11-29","author":{"@type":"Organization","name":"The Gas Safety Post"},"publisher":{"@type":"Organization","name":"The Gas Safety Post"},"mainEntityOfPage":"https://the-gas-safety-post.pages.dev/zh/articles/wireless-gas-detection.html","description":"WirelessHART 与 ISA100 说明、无线电型号核准与防爆认证的区别、电池与更新率的权衡、采购问题清单。"}
+</script>
+</head>
+<body>
+<header class="masthead">
+  <div class="wrap">
+    <span class="signal" aria-hidden="true"><i></i><i></i><i></i></span>
+    <div class="brand">气体安全邮报<small>The Gas Safety Post · 中文版</small></div>
+    <nav>
+      <a href="../">首页</a>
+      <a href="../about.html">关于</a>
+      <a href="../contact.html">联系</a>
+      <a class="lang" href="../../en/articles/wireless-gas-detection.html" hreflang="en">English</a>
+    </nav>
+  </div>
+</header>
+
+<p class="lang-switch">English version: <a href="../../en/articles/wireless-gas-detection.html" hreflang="en">Wireless Gas Detection: Protocols, Radio Approvals and Battery Reality</a></p>
+
+<article class="post">
+  <h1>无线气体探测：协议、无线电核准与电池的实话</h1>
+  <p class="byline">技术原理 · 气体安全邮报 · 2026 年 11 月 29 日</p>
+
+  <p>给一台固定式探测器拉电缆，常常是整件事里最贵的部分——跨罐区、穿运行中的装置、到临时作业面。无线探测器承诺把这笔钱省掉，有时候它真的能。但“无线”两个字打包了三个容易被糊弄过去的问题：电台之间怎么说话、这台电在你的国家能不能合法开机、电池的账按你的风险算够不够用。这篇把它们拆开讲。</p>
+
+  <h2>你实际会遇到的两种协议</h2>
+  <p>工业无线气体探测器压倒性地使用两种网状网标准，都建立在 2.4 GHz 的 IEEE 802.15.4 电台基础之上：</p>
+  <ul>
+    <li><strong>WirelessHART</strong>（标准号 IEC 62591）：HART 体系的无线延伸。设备自组织成网，借邻居绕障转发，汇到网关后以 HART 或 Modbus 等形式交给控制系统。厂里已经在用 HART 仪表的，概念和工具链都不会陌生。</li>
+    <li><strong>ISA100.11a</strong>（标准号 IEC 62734）：ISA100 家族的通用工业无线标准，设计上要在一张网上承载多种协议和应用类型，路由方式更灵活，支持隧道封装。</li>
+  </ul>
+  <p>关键一句：两者在设备层<strong>不互通</strong>——WirelessHART 的探测器进不了 ISA100 的网。所以协议选择本质上是厂商生态选择，应该在工厂层面定，而不是一张采购单定一次。此外市场上还有厂商私有的 sub-GHz 链路，以及面向偏远和临时站点的蜂窝、LoRa 类方案——都是正经工具，但各自的网络与核准故事都要单独核。</p>
+
+  <h2>为什么会有一张“无线电证书”</h2>
+  <p>无线电发射设备是共享频谱里的客人。每个国家都对频谱立了规矩：只能在许可频段内、以限定功率发射，不能干扰邻居业务。证明自己守规矩的，就是无线电发射设备型号核准——国内是 SRRC 核准，美国是 FCC 授权，欧洲是 CE 体系下的无线电设备要求，其他国家各有对应制度。</p>
+  <p>两个最容易栽的跟头：</p>
+  <ul>
+    <li><strong>无线电核准和防爆认证是两本账。</strong>防爆合格证（国内的防爆合格证、国际的 ATEX/IECEx）说的是“这台设备不会点燃周围气氛”；它对“这台电在你的国家能不能合法发射”一个字都没说。一台探测器可以防爆证齐全，同时在你的辖区里是一台未核准的电台。</li>
+    <li><strong>核准是绑定具体配置的。</strong>证书覆盖的是确定的产品：那个无线模块、那副天线、那个固件家族。换了天线、换了模块的变型，在法规意义上是另一台电台，要重新评估。</li>
+  </ul>
+  <p>还有第三本账要分清：<em>协议</em>认证（比如 WirelessHART 的一致性认证）说的是“它能正确地说这种语言”，属于互操作保证——不是发射许可，更不是防爆。三本账，三个完全不同的承诺，采购时要三份文件分开要。</p>
+
+  <h2>电池的实话：寿命是拿发送间隔换的</h2>
+  <p>无线探测器的电池寿命不是固有属性，是你和发送间隔做的一笔交易。每几秒测一次、发一次的设备，和每分钟报一次平安的设备，过的是完全不同的日子；而气体探测恰恰对延迟零容忍——它的全部意义就是早报警。样本上写“电池寿命 X 年”时，请追问：在什么发送间隔下、什么温度下、承担多少转发负担时？网状网里替邻居转发是要花别人电池的，忙碌的路由节点比叶子节点耗电快得多；低温还会再砍一刀。这些都不否定无线的价值，但都应该出现在设计里，而不是调试现场的惊喜里。</p>
+  <p>还有一个有线系统免费附送的问题：在线监督。健康的无线系统必须持续证明每台设备都活着、在报告，并对“沉默”报警——因为从控制室看去，没电的探测器和安全的气氛长得一模一样，除非系统能把两者分开。</p>
+
+  <div class="ad-slot" data-slot="article-mid"><!-- 广告位预留。AdSense 审核通过后才加入广告代码。 --></div>
+
+  <div class="checklist">
+    <h3>下单之前，把这八个问题问完</h3>
+    <ul>
+      <li>什么协议？和厂里已有（或规划中）的无线基础设施、网关容量对得上吗？</li>
+      <li>把<em>我这个国家</em>的无线电核准文件给我看——针对这个确切型号和天线，不是兄弟产品的。</li>
+      <li>分开要：我的分区和气体组别对应的防爆合格证；以及测量性能评价文件。三本账，三份文件。</li>
+      <li>按<em>我要求的</em>发送间隔和最不利温度算，电池寿命是多少？这台设备替邻居转发时又是多少？</li>
+      <li>通信中断怎么检测、怎么报警？设备死了，控制室看到的是什么？</li>
+      <li>所选发送间隔下，端到端报警延迟是多少？响应预案接受得了吗？</li>
+      <li>电池在现场怎么换——能在危险区热插拔，还是这个测点要停机离线？</li>
+      <li>网络需要我配套什么：网关、中继、现场勘测？日后频谱干扰出了问题，算谁的？</li>
+    </ul>
+  </div>
+
+  <p>无线在电缆实在拉不过去的地方、临时和移动测点、以及为补覆盖盲区而挖沟不划算的地方，挣得理直气壮。而挣得诚实的前提是：协议合厂情，电台在当地合法，电池的账按风险要求的发送间隔算——而不是按样本数字最好看的那个间隔算。</p>
+</article>
+
+<footer class="site">
+  <div class="wrap">
+    <div class="cols">
+      <div>
+        <h4>阅读</h4>
+        <ul>
+          <li><a href="choosing-fixed-gas-detector.html">固定式探测器选型</a></li>
+          <li><a href="calibration-bump-testing.html">标定与功能测试</a></li>
+          <li><a href="sensor-technologies-compared.html">三种传感器对比</a></li>
+          <li><a href="sil-gas-detection.html">气体探测与 SIL</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>本站</h4>
+        <ul>
+          <li><a href="../about.html">关于</a></li>
+          <li><a href="../privacy.html">隐私政策</a></li>
+          <li><a href="../contact.html">联系我们</a></li>
+        </ul>
+      </div>
+    </div>
+    <p class="fine">© 2026 气体安全邮报（The Gas Safety Post）。本站内容为基于公开行业知识的原创编辑内容。</p>
+  </div>
+</footer>
+</body>
+</html>
