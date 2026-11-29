@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://the-gas-safety-post.pages.dev/sitemap.xml

@@ -1,0 +1,125 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
+        xmlns:xhtml="http://www.w3.org/1999/xhtml">
+  <!-- Placeholder base URL: https://the-gas-safety-post.pages.dev — swap at deploy time (see README.md). -->
+
+  <url>
+    <loc>https://the-gas-safety-post.pages.dev/en/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://the-gas-safety-post.pages.dev/en/"/>
+    <xhtml:link rel="alternate" hreflang="zh" href="https://the-gas-safety-post.pages.dev/zh/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://the-gas-safety-post.pages.dev/en/"/>
+    <lastmod>2026-11-29</lastmod>
+  </url>
+  <url>
+    <loc>https://the-gas-safety-post.pages.dev/zh/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://the-gas-safety-post.pages.dev/en/"/>
+    <xhtml:link rel="alternate" hreflang="zh" href="https://the-gas-safety-post.pages.dev/zh/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://the-gas-safety-post.pages.dev/en/"/>
+    <lastmod>2026-11-29</lastmod>
+  </url>
+
+  <url>
+    <loc>https://the-gas-safety-post.pages.dev/en/about.html</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://the-gas-safety-post.pages.dev/en/about.html"/>
+    <xhtml:link rel="alternate" hreflang="zh" href="https://the-gas-safety-post.pages.dev/zh/about.html"/>
+    <lastmod>2026-11-29</lastmod>
+  </url>
+  <url>
+    <loc>https://the-gas-safety-post.pages.dev/zh/about.html</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://the-gas-safety-post.pages.dev/en/about.html"/>
+    <xhtml:link rel="alternate" hreflang="zh" href="https://the-gas-safety-post.pages.dev/zh/about.html"/>
+    <lastmod>2026-11-29</lastmod>
+  </url>
+
+  <url>
+    <loc>https://the-gas-safety-post.pages.dev/en/privacy.html</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://the-gas-safety-post.pages.dev/en/privacy.html"/>
+    <xhtml:link rel="alternate" hreflang="zh" href="https://the-gas-safety-post.pages.dev/zh/privacy.html"/>
+    <lastmod>2026-11-29</lastmod>
+  </url>
+  <url>
+    <loc>https://the-gas-safety-post.pages.dev/zh/privacy.html</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://the-gas-safety-post.pages.dev/en/privacy.html"/>
+    <xhtml:link rel="alternate" hreflang="zh" href="https://the-gas-safety-post.pages.dev/zh/privacy.html"/>
+    <lastmod>2026-11-29</lastmod>
+  </url>
+
+  <url>
+    <loc>https://the-gas-safety-post.pages.dev/en/contact.html</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://the-gas-safety-post.pages.dev/en/contact.html"/>
+    <xhtml:link rel="alternate" hreflang="zh" href="https://the-gas-safety-post.pages.dev/zh/contact.html"/>
+    <lastmod>2026-11-29</lastmod>
+  </url>
+  <url>
+    <loc>https://the-gas-safety-post.pages.dev/zh/contact.html</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://the-gas-safety-post.pages.dev/en/contact.html"/>
+    <xhtml:link rel="alternate" hreflang="zh" href="https://the-gas-safety-post.pages.dev/zh/contact.html"/>
+    <lastmod>2026-11-29</lastmod>
+  </url>
+
+  <url>
+    <loc>https://the-gas-safety-post.pages.dev/en/articles/choosing-fixed-gas-detector.html</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://the-gas-safety-post.pages.dev/en/articles/choosing-fixed-gas-detector.html"/>
+    <xhtml:link rel="alternate" hreflang="zh" href="https://the-gas-safety-post.pages.dev/zh/articles/choosing-fixed-gas-detector.html"/>
+    <lastmod>2026-11-29</lastmod>
+  </url>
+  <url>
+    <loc>https://the-gas-safety-post.pages.dev/zh/articles/choosing-fixed-gas-detector.html</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://the-gas-safety-post.pages.dev/en/articles/choosing-fixed-gas-detector.html"/>
+    <xhtml:link rel="alternate" hreflang="zh" href="https://the-gas-safety-post.pages.dev/zh/articles/choosing-fixed-gas-detector.html"/>
+    <lastmod>2026-11-29</lastmod>
+  </url>
+
+  <url>
+    <loc>https://the-gas-safety-post.pages.dev/en/articles/calibration-bump-testing.html</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://the-gas-safety-post.pages.dev/en/articles/calibration-bump-testing.html"/>
+    <xhtml:link rel="alternate" hreflang="zh" href="https://the-gas-safety-post.pages.dev/zh/articles/calibration-bump-testing.html"/>
+    <lastmod>2026-11-29</lastmod>
+  </url>
+  <url>
+    <loc>https://the-gas-safety-post.pages.dev/zh/articles/calibration-bump-testing.html</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://the-gas-safety-post.pages.dev/en/articles/calibration-bump-testing.html"/>
+    <xhtml:link rel="alternate" hreflang="zh" href="https://the-gas-safety-post.pages.dev/zh/articles/calibration-bump-testing.html"/>
+    <lastmod>2026-11-29</lastmod>
+  </url>
+
+  <url>
+    <loc>https://the-gas-safety-post.pages.dev/en/articles/sensor-technologies-compared.html</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://the-gas-safety-post.pages.dev/en/articles/sensor-technologies-compared.html"/>
+    <xhtml:link rel="alternate" hreflang="zh" href="https://the-gas-safety-post.pages.dev/zh/articles/sensor-technologies-compared.html"/>
+    <lastmod>2026-11-29</lastmod>
+  </url>
+  <url>
+    <loc>https://the-gas-safety-post.pages.dev/zh/articles/sensor-technologies-compared.html</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://the-gas-safety-post.pages.dev/en/articles/sensor-technologies-compared.html"/>
+    <xhtml:link rel="alternate" hreflang="zh" href="https://the-gas-safety-post.pages.dev/zh/articles/sensor-technologies-compared.html"/>
+    <lastmod>2026-11-29</lastmod>
+  </url>
+
+  <url>
+    <loc>https://the-gas-safety-post.pages.dev/en/articles/sil-gas-detection.html</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://the-gas-safety-post.pages.dev/en/articles/sil-gas-detection.html"/>
+    <xhtml:link rel="alternate" hreflang="zh" href="https://the-gas-safety-post.pages.dev/zh/articles/sil-gas-detection.html"/>
+    <lastmod>2026-11-29</lastmod>
+  </url>
+  <url>
+    <loc>https://the-gas-safety-post.pages.dev/zh/articles/sil-gas-detection.html</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://the-gas-safety-post.pages.dev/en/articles/sil-gas-detection.html"/>
+    <xhtml:link rel="alternate" hreflang="zh" href="https://the-gas-safety-post.pages.dev/zh/articles/sil-gas-detection.html"/>
+    <lastmod>2026-11-29</lastmod>
+  </url>
+
+  <url>
+    <loc>https://the-gas-safety-post.pages.dev/en/articles/wireless-gas-detection.html</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://the-gas-safety-post.pages.dev/en/articles/wireless-gas-detection.html"/>
+    <xhtml:link rel="alternate" hreflang="zh" href="https://the-gas-safety-post.pages.dev/zh/articles/wireless-gas-detection.html"/>
+    <lastmod>2026-11-29</lastmod>
+  </url>
+  <url>
+    <loc>https://the-gas-safety-post.pages.dev/zh/articles/wireless-gas-detection.html</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://the-gas-safety-post.pages.dev/en/articles/wireless-gas-detection.html"/>
+    <xhtml:link rel="alternate" hreflang="zh" href="https://the-gas-safety-post.pages.dev/zh/articles/wireless-gas-detection.html"/>
+    <lastmod>2026-11-29</lastmod>
+  </url>
+
+</urlset>
